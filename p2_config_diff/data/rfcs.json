@@ -1,0 +1,8 @@
+{
+  "bgp": {"rfc": "RFC 4271", "title": "A Border Gateway Protocol 4 (BGP-4)", "note": "Core BGP. A network statement advertises a prefix to peers only if a matching route is in the routing table."},
+  "bgp authentication": {"rfc": "RFC 5925", "title": "The TCP Authentication Option", "note": "TCP-AO replaces TCP MD5 (RFC 2385) for protecting BGP sessions. Removing session auth lets anyone who can spoof the peer's address attempt to reset or hijack the session."},
+  "snmp": {"rfc": "RFC 3414", "title": "User-based Security Model for SNMPv3", "note": "SNMPv1/v2c communities are cleartext shared secrets. A read-write community allows configuration changes."},
+  "ntp": {"rfc": "RFC 5905", "title": "Network Time Protocol Version 4", "note": "Time source changes affect log correlation, certificates and Kerberos. NTS (RFC 8915) authenticates NTP."},
+  "telnet": {"rfc": "RFC 854", "title": "Telnet Protocol Specification", "note": "Telnet sends credentials in cleartext."},
+  "ospf": {"rfc": "RFC 2328", "title": "OSPF Version 2", "note": "Link-state IGP."}
+}
