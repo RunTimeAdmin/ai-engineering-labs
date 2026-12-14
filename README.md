@@ -1,6 +1,6 @@
 # AI Engineering Labs
 
-Companion code for *AI Engineering for Network and Security Engineers*. One folder per level of the
+Companion code for [*AI Engineering for Network and Security Engineers*](https://leanpub.com/aiengineeringfornetworkandsecurityengineers). One folder per level of the
 book, each a small working project built from network and security work: firewall logs, router
 configs, runbooks, a fake branch network, an incident crew with an approval gate.
 
